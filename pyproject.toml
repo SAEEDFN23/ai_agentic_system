@@ -1,0 +1,23 @@
+[project]
+name = "ai_agentic_system"                                  # The distribution/package name
+version = "1.0.0"                                           # Current project version (semantic versioning recommended)
+description = "A production grade AI agentic system."       # Short description shown on package indexes
+authors = [                                                 # Authors and contributes of the project
+    { name="saeid mohammed", email="s75794973@gmail.com" }
+]
+readme = "README.md"                                        # README file used for long description
+requires-python = ">=3.13"                                  # Minimum supported Python version
+license = { file = "LICENSE" }                              # License of the project
+keywords = ["chatbot", "ai agentic system"]                 # Keywords used for package discovery and search
+dependencies = [
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.urls]                                              # Project repository URL
+Repository = "https://github.com/SAEEDFN23/ai_agentic_system.git"
+
+
+
+
+

@@ -27,10 +27,11 @@ def load_env_file()->str | Path | None:
     env_files=[Path(base_dir,f".env.{env.value}"), Path(base_dir,".env")]
     for env_file in env_files:
         if env_file.is_file():
-            load_dotenv(env_file)
+            load_dotenv(env_file, override=True)
             print(f"loaded enviroment from {env_file}")
             return env_file
-    return None    
+    return None
+print(get_enviroment())    
 
 
 
